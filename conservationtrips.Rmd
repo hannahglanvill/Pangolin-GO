@@ -1,0 +1,68 @@
+---
+title: "Conservation Trips"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<p style="font-size: 22px; color: #174F45; font-style: italic; text-align: center; margin: 20px 0;">
+  Immersive experiences that make a real difference
+</p>
+
+<center>
+  <img src="images/IMG_9542.jpg" width="500px" style="margin-top: 20px; margin-bottom: 20px;">
+</center>
+
+
+### What We Offer
+Pangolin Go specializes in curating meaningful conservation experiences from start to finish. These aren't just ordinary tours—they're opportunities to get your hands dirty and contribute directly to wildlife protection and environmental conservation.
+
+### Hands-On Conservation
+Our trips provide direct contact with the environment where your participation creates tangible, positive impact. Whether you're assisting with rhino dehorning operations to protect these magnificent creatures from poaching, participating in bird ringing programs to support vital migration research, or engaging in habitat restoration projects, every experience is designed to connect you meaningfully with conservation work.
+
+<div style="overflow: auto; margin-bottom: 30px;">
+  <img src="images/20190622_095832.jpg" style="float: right; width: 200px; margin-left: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+  
+  <strong>Wildlife Protection Activities:</strong>
+  <ul>
+    <li>Rhino dehorning operations with experienced veterinary teams</li>
+    <li>Bird ringing and monitoring programs</li>
+    <li>Habitat restoration and alien vegetation clearing</li>
+    <li>Wildlife monitoring and data collection</li>
+  </ul>
+</div>
+
+<div style="overflow: auto; margin-bottom: 30px;">
+  <img src="images/IMG-20260105-WA0022.jpg" style="float: right; width: 200px; margin-left: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+  
+  <strong>What's Included:</strong>
+    <ul>
+        <li>Expert guidance from conservation professionals</li>
+        <li>All necessary safety equipment and training</li>
+        <li>Transportation throughout the trip</li>
+        <li>Accommodation arrangements</li>
+        <li>Educational briefings on conservation challenges and solutions</li>
+    </ul>
+</div>
+
+### Who Should Join
+These trips are perfect for nature enthusiasts, aspiring conservationists, educators, students, or anyone passionate about making a hands-on difference in protecting our natural world. No previous experience is necessary— just a willingness to learn and contribute.
+
+<p style="font-size: 22px; color: #174F45; font-style: italic; text-align: center; margin: 20px 0;">
+  Immersive experiences that make a real difference
+</p>
+
+<div class="image-gallery">
+  <div class="gallery-item">![](images/IMG-20211223-WA0006.jpg)</div>
+  <div class="gallery-item">![](images/20191217_170408.jpg)</div>
+  <div class="gallery-item">![](images/20191219_085525.jpg)</div>
+  <div class="gallery-item">![](images/20191218_070108.jpg)</div>
+  <div class="gallery-item">![](images/20230711_081649.jpg)</div>
+  <div class="gallery-item">![](images/20230713_115501.jpg)</div>
+  <div class="gallery-item">![](images/20191214_174810.jpg)</div>
+  <div class="gallery-item">![](images/IMG_9527.jpg)</div>
+  <div class="gallery-item">![](images/IMG-20260119-WA0049.jpg)</div>
+  <div class="gallery-item">![](images/20250629_104622.jpg)</div>
+</div>

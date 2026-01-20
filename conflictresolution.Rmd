@@ -1,0 +1,53 @@
+---
+title: "Conflict Resolution"
+output: 
+  html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(bsplus)
+```
+
+<p style="font-size: 22px; color: #174F45; font-style: italic; text-align: center; margin: 20px 0;">Building bridges through conversation and understanding</p>
+
+### Our Approach
+
+At the heart of effective conflict resolution lies genuine relationship building. Pangolin Go creates safe, neutral platforms for meaningful conversations, helping individuals and groups navigate disagreements and find common ground.
+
+### Restorative Justice Philosophy
+
+Our work is grounded in restorative justice principles, which focus on repairing harm and rebuilding relationships rather than simply assigning blame. This approach recognizes that sustainable solutions come from understanding all perspectives and working collaboratively toward healing and resolution.
+
+### What We Do
+
+**Facilitation Services:**
+<ul>
+  <li>Creating safe spaces for difficult conversations</li>
+  <li>Steering discussions with neutrality and care</li>
+  <li>Mediating disputes in educational, community, and organizational settings</li>
+  <li>Guiding groups through collaborative problem-solving processes</li>
+</ul>
+
+**Relationship Building:**
+<ul>
+  <li>Establishing trust between conflicting parties</li>
+  <li>Identifying common values and shared goals</li>
+  <li>Developing communication strategies that work</li>
+  <li>Supporting long-term reconciliation and cooperation</li>
+</ul>
+
+### The Power of Dialogue
+
+Conflict is natural, but it doesn't have to be destructive. Through skilled facilitation and a commitment to understanding each person's needs and perspectives, we help transform tension into opportunity—opportunity for growth, deeper understanding, and stronger relationships.
+
+### Who We Work With
+
+We support schools, community organizations, businesses, families, and any groups experiencing conflict who are committed to finding constructive solutions. Our approach is adaptable to diverse cultural contexts and situations.
+
+### Let's Talk
+
+If you're facing a challenging situation that could benefit from neutral facilitation and restorative approaches, we're here to help create pathways toward resolution.
+
+<center>
+  <img src="images/IMG-20260119-WA0062.jpg" width="500px" style="margin-top: 20px; margin-bottom: 20px;">
+</center>

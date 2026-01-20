@@ -1,0 +1,72 @@
+---
+title: "Building Site Supervision"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<p style="font-size: 22px; color: #174F45; font-style: italic; text-align: center; margin: 20px 0;">Transforming spaces with thoughtful design and expert oversight</p>
+
+<center>
+  <img src="images/IMG-20260119-WA0069.jpg" width="500px" style="margin-top: 20px; margin-bottom: 20px;">
+</center>
+
+### Your Building Project Partner
+
+Building, renovating, or redesigning a space can feel overwhelming. Pangolin Go provides professional site supervision that gives you confidence throughout your project, ensuring your vision becomes reality with quality craftsmanship and thoughtful attention to detail.
+
+### What We Offer
+
+<div style="overflow: auto; margin-bottom: 30px;">
+  <img src="images/IMG-20260119-WA0077.jpg" style="float: right; width: 200px; margin-left: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+  
+  <strong>Comprehensive Site Supervision:</strong>
+  <ul>
+    <li>Project oversight from initial planning through completion</li>
+    <li>Quality control and workmanship monitoring</li>
+    <li>Coordination between contractors, suppliers, and designers</li>
+    <li>Timeline management and progress reporting</li>
+    <li>Problem-solving as challenges arise</li>
+  </ul>
+</div>
+
+<div style="overflow: auto; margin-bottom: 30px;">
+  <img src="images/IMG-20260119-WA0082.jpg" style="float: right; width: 200px; margin-left: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+  
+  <strong>Garden Services:</strong>
+  <ul>
+    <li>Plant selection for local climate and biodiversity</li>
+    <li>Creating outdoor living areas that suit your lifestyle</li>
+    <li>Wildlife-friendly garden design</li>
+    <li>Sustainable landscaping solutions</li>
+    <li>Transforming gardens into extensions of your home</li>
+  </ul>
+</div>
+
+### Why Professional Supervision Matters
+
+Having an experienced eye overseeing your building or renovation project means:
+<ul>
+  <li>Avoiding costly mistakes and delays</li>
+  <li>Ensuring work meets quality standards</li>
+  <li>Having an advocate who understands your vision</li>
+  <li>Peace of mind throughout the process</li>
+  <li>Spaces that truly work for how you live</li>
+</ul>
+
+### Feeling Comfortable With Building
+
+Our goal is simple: to help you feel comfortable and confident with your building, renovation, or design project. Whether it's a complete home renovation, a garden transformation, or interior redesign, we bring expertise, passion, and practical problem-solving to every project.
+
+
+### Before - After
+<div class="image-gallery">
+  <div class="gallery-item">![](images/kitchenbefore.jpg)</div>
+  <div class="gallery-item">![](images/1000096130.jpg)</div>
+  <div class="gallery-item">![](images/IMG-20260119-WA0035.jpg)</div>
+  <div class="gallery-item">![](images/IMG-20260119-WA0070.jpg)</div>
+  <div class="gallery-item">![](images/diningbefore.jpg)</div>
+  <div class="gallery-item">![](images/IMG-20260119-WA0083.jpg)</div>
+</div>

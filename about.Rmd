@@ -1,0 +1,24 @@
+---
+title: "About Leon"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<center>
+ <img src="images/Leon.jpg" width="500px" style="margin-bottom: 20px; margin-top: 20px;">
+</center>
+
+Leon Glanvill is a retired teacher, community builder, and practical problem-solver with nearly four decades of experience working with people, wildlife, and rural communities across southern Africa.
+
+He spent 39 years in education, including 27 years managing and running boarding houses, and played a key role in the development of a school in a rural area of South Africa. Alongside his teaching career, Leon has been deeply involved in hands-on community development projects, helping to build 18 houses, construct a pre-school classroom, install water tanks to supply schools, and renovate classrooms in under-resourced areas.
+
+Leon’s conservation involvement spans over 35 years, during which he has participated in the dehorning of more than 18 rhinos, assisted with radio-collaring wildlife, and contributed extensively to bird ringing, adding over 1,500 birds to SANBI records. He has also planned, organised, and led wildlife and conservation trips throughout southern Africa, including Zambia, Zimbabwe, and Namibia.
+
+For more than 20 years, Leon has led conservation trips, with a particular focus on small, meaningful group experiences such as family groups, parent-and-child trips, and nature-tracking journeys. Across 39 years of trip leadership, these experiences have been conducted safely and without incident.
+
+Leon holds a valid police clearance and is cleared to work with people of all ages. His work is grounded in care, responsibility, and a deep respect for both people and the natural world.
+
+Leon offers a wide variety of services including conservation trips, building site supervision, and conflict resolution. 
