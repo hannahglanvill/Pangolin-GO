@@ -12,7 +12,7 @@ knitr::opts_chunk$set(echo = TRUE)
 </p>
 
 <center>
-  <img src="images/IMG_9542.JPG" width="500px" style="margin-top: 20px; margin-bottom: 20px;">
+  <img src="images/IMG_9542.jpg" width="500px" style="margin-top: 20px; margin-bottom: 20px;">
 </center>
 
 
@@ -54,6 +54,7 @@ These trips are perfect for nature enthusiasts, aspiring conservationists, educa
   Immersive experiences that make a real difference
 </p>
 
+
 <div class="image-gallery">
   <div class="gallery-item">![](images/IMG-20211223-WA0006.jpg)</div>
   <div class="gallery-item">![](images/20191217_170408.jpg)</div>
@@ -62,7 +63,7 @@ These trips are perfect for nature enthusiasts, aspiring conservationists, educa
   <div class="gallery-item">![](images/20230711_081649.jpg)</div>
   <div class="gallery-item">![](images/20230713_115501.jpg)</div>
   <div class="gallery-item">![](images/20191214_174810.jpg)</div>
-  <div class="gallery-item">![](images/IMG_9527.JPG)</div>
+  <div class="gallery-item">![](images/IMG_9527.jpg)</div>
   <div class="gallery-item">![](images/IMG-20260119-WA0049.jpg)</div>
   <div class="gallery-item">![](images/20250629_104622.jpg)</div>
 </div>
