@@ -12,6 +12,9 @@ navbar:
     - text: " Conservation Trips"
       icon: fa-leaf
       href: conservationtrips.html
+    - text: " Tutoring"
+      icon: fa-chalkboard-teacher
+      href: tutoring.html
     - text: " Building Site Supervision"
       icon: fa-hard-hat
       href: buildingsite.html

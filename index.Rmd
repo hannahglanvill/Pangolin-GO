@@ -9,11 +9,12 @@ knitr::opts_chunk$set(echo = TRUE)
 <p style="font-size: 22px; color: #174F45; font-style: italic; text-align: center; margin: 20px 0;">Filling a gap and creating solutions in conservation, people, and the built environment.</p>
 
 ### Who is Pangolin GO?
-Pangolin GO is a small, values-driven business founded by Leon Glanvill, offering hands-on conservation experiences, community-based building projects, and facilitation support in a variety of settings.
+Pangolin GO is a small, values-driven business founded by Leon Glanvill, offering hands-on conservation experiences, expert tutoring for high-school biology and primary school subjects, community-based building projects, and facilitation support in a variety of settings.
 
-The work of Pangolin GO spans three key areas:
+The work of Pangolin GO spans four key areas:
 <ul>
     <li>the organisation of highly rated conservation trips across Southern Africa</li>
+    <li>tutoring services from a former Life Sciences teacher with decades of experience</li>
     <li>the supervision and management of building projects in and around Cape Town</li>
     <li>conflict resolution and facilitation, drawing on decades of experience working with people from diverse backgrounds</li>
 </ul>
@@ -23,7 +24,7 @@ Leon is a retired teacher with nearly four decades of experience in education, c
 ### The Name: Pangolin GO
 After days of field work that which were filled with wonderful sightings of animals. This included the big five. One of the visiting researchers from overseas asked daily to see pangolin. The team explained how rare sightings were and they were mainly nocturnal. After two weeks of being asked daily, the last day came. When this visitor asked about seeing pangolin, they got the answer: “pangolin go”. In life, we often ask for things that are not easy to access. It can be because of looking at a situation in the wrong way or at the wrong time. Pangolin GO addresses this and works to get to see the pangolin you look for. 
 
-### Upcoming Events: 
+### Upcoming Conservation Trips: 
 <ul> 
     <li>📍 <strong>Munywana Conservancy</strong> – 5-10 July 2026 - Camino Munywana  (discussions and philosophies of life) </li> 
     <li>📍 <strong>Munywana Conservancy</strong> - 12-17 July 2026 - Ranger Course (Grade 9 moms and sons) - <strong>FULL</strong> </li> 

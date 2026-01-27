@@ -1,0 +1,58 @@
+---
+title: "Tutoring"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<p style="font-size: 22px; color: #174F45; font-style: italic; text-align: center; margin: 20px 0;">
+  Four decades of teaching experience, one student at a time
+</p>
+
+<center>
+  <img src="images/leondesk.jpg" width="500px" style="margin-top: 20px; margin-bottom: 20px;">
+</center>
+
+Every student learns differently, and sometimes they need individual attention to truly thrive. Pangolin GO provides personalised tutoring that builds confidence, strengthens understanding, and helps students develop a genuine love for learning.
+
+### What We Offer
+
+High School Life Sciences:
+<ul>
+  <li>Comprehensive support across the Life Sciences curriculum</li>
+  <li>Practical examples drawn from real-world conservation experience</li>
+  <li>Exam preparation and study technique guidance</li>
+  <li>Making complex concepts accessible and engaging</li>
+  <li>Building scientific thinking and problem-solving skills</li>
+</ul>
+
+
+Primary School Subjects:
+<ul>
+  <li>Foundation skills in reading, writing, and mathematics</li>
+  <li>Support across all primary school subjects</li>
+  <li>Patient, encouraging approach for younger learners</li>
+  <li>Building confidence and independent learning habits</li>
+  <li>Creating a positive, supportive learning environment</li>
+</ul>
+
+
+### Why Experience Matters
+
+With 39 years in education, including teaching at Bishops Diocesan College and running a school in rural Ingwavuma, Leon brings:
+
+<ul>
+  <li>Deep understanding of how different students learn</li>
+  <li>Patience developed through decades of working with young people</li>
+  <li>Real-world examples that bring subjects to life</li>
+  <li>A genuine passion for helping students succeed</li>
+  <li>Valid police clearance and extensive safeguarding experience</li>
+</ul>
+
+### Creating Confident Learners
+
+Our approach is simple: meet students where they are, build on their strengths, and create a safe space where asking questions is encouraged. Whether your child needs help catching up, wants to get ahead, or simply learns better with individual attention, we're here to support their educational journey.
+
+Tutoring sessions can take place in person or online. We work with students at their own pace, ensuring they truly understand concepts rather than just memorizing for tests.
